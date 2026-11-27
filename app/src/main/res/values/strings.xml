@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">APK.1 安装器</string>
+    <string name="app_subtitle">专为 QQ 自动重命名的 .apk.1 文件打造</string>
+    <string name="pick_file">选择 .apk.1 文件</string>
+    <string name="repick_file">选择其他文件</string>
+    <string name="install_now">立即安装</string>
+    <string name="grant_permission">去授权</string>
+    <string name="permission_needed_title">需要「安装未知应用」权限</string>
+    <string name="permission_needed_desc">Android 系统要求授权后才能由本应用调起安装包安装程序。</string>
+    <string name="empty_title">快速安装 .apk.1 安装包</string>
+    <string name="empty_desc">方式一：在 QQ 中点击 .apk.1 文件 →「用其他应用打开」或「分享」到本应用。\n方式二：点击下方按钮从系统文件管理器中直接选择。</string>
+    <string name="auto_install_title">打开文件后自动调起安装</string>
+    <string name="auto_install_desc">从 QQ 或文件管理器打开 .apk.1 时，解析完成后直接弹出系统安装界面</string>
+    <string name="clear_cache">清理临时安装包缓存</string>
+    <string name="cache_size_format">当前缓存：%1$s</string>
+    <string name="parsing_file">正在解析安装包…</string>
+    <string name="invalid_apk">所选文件不是有效的 Android 安装包（APK）</string>
+    <string name="read_error">读取文件失败：%1$s</string>
+    <string name="install_error">无法调起系统安装器：%1$s</string>
+    <string name="cache_cleared">已清理临时缓存</string>
+</resources>
